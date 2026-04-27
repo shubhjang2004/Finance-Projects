@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+langchain
+langchain-core
+langchain-community
+langchain-chroma
+langchain-anthropic
+langchain-text-splitters
+chromadb
+beautifulsoup4
+sentence-transformers
+torch
+python-dotenv
+requests
+pydantic
+numpy

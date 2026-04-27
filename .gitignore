@@ -1,0 +1,6 @@
+.env
+SEC_Filings/
+SEC_ChromaDB/
+__pycache__/
+*.pyc
+.DS_Store
